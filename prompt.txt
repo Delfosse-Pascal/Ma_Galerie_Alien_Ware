@@ -1,0 +1,71 @@
+
+But du code : creation d'un CMS en html pour disk dur local
+creation de fichier .BAT pour cree un index.html et ses dependence
+dans le tiroir images j'ai de wallpapper HD
+le .bat doit lire dans les tiroirs et cree des fichier exemple Page_Wallapper_01.html ect... 
+dans ces pages une miniature doit etre cree 400X300 px avec le lien hypertext pour une ouverture de l'image de taille relle dans une nouvelle fenetre en full ecran
+le non des images doit etre en dessous de la miniature
+
+Mise en page : CSS intégré  couleurs, polices, alignements 4 colonne de miniature par page sur 6 donc 24 miniature maximum par page.
+Comportement : Si besoin, mentionne les interactions (JavaScript, animations…).
+Contraintes : Compatibilité mobile, accessibilité, normes HTML5, etc.
+
+Crée un code HTML5 complet pour une page web personnelle.
+
+Un en-tête avec mon nom et un menu horizontal (Accueil, À propos, Contact).
+Une section principale avec une photo à gauche et un texte de présentation à droite.
+Un pied de page avec mes réseaux sociaux (icônes cliquables).
+Le style doit être intégré dans la balise <style> avec un design moderne, fond clair, texte sombre, police sans-serif.
+Le code doit être responsive et valide W3C.
+
+
+3️⃣ Exemple de code généré à partir de ce prompt
+Html<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Page Personnelle</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; color: #333; }
+        header { background: #4CAF50; color: white; padding: 1em; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        main { display: flex; flex-wrap: wrap; padding: 20px; }
+        main img { max-width: 300px; border-radius: 8px; margin-right: 20px; }
+        footer { background: #333; color: white; text-align: center; padding: 1em; }
+        @media (max-width: 600px) {
+            main { flex-direction: column; align-items: center; }
+            main img { margin: 0 0 20px 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jean Dupont</h1>
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#">À propos</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <img src="photo.jpg" alt="Photo de Jean Dupont">
+        <div>
+            <h2>Bienvenue</h2>
+            <p>Je suis développeur web passionné par la création de sites modernes et accessibles.</p>
+        </div>
+    </main>
+    <footer>
+        <p>Suivez-moi : 
+            <a href="#">Facebook</a> | 
+            <a href="#">Twitter</a> | 
+            <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+</body>
+</html>
+
+
+💡 Astuce : Plus ton prompt est détaillé, plus le code généré sera proche de ce que tu veux.
+Si tu veux, je peux te préparer un modèle de prompt réutilisable pour générer n’importe quel type de page HTML.
+Veux-tu que je te prépare ce modèle ?
